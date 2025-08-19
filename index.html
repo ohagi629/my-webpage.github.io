@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>じゃんけんゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>じゃんけんゲーム</h1>
+    
+    <div id="choices">
+        <button onclick="play('グー')">グー</button>
+        <button onclick="play('チョキ')">チョキ</button>
+        <button onclick="play('パー')">パー</button>
+    </div>
+
+    <div id="result">
+        <p id="user-choice"></p>
+        <p id="computer-choice"></p>
+        <p id="winner"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
